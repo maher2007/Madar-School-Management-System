@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.sqlite*
+*.db*
+*.sql
+*.zip
+.env*
+backups/
+uploads/
+*.xlsx
+!Students.xlsx
